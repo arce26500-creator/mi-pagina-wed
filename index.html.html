@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Navidad · Historia, tradiciones y magia</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--bg:#07140f;--bg2:#0d2a1e;--red:#b3122b;--gold:#e8c26a;--ink:#f6efe0;--mute:#b9c4b8;--card:rgba(255,255,255,.06);--line:rgba(232,194,106,.28);
+--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,system-ui,sans-serif;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px));height:auto}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);background:radial-gradient(1200px 700px at 20% -10%,#14412d,transparent),radial-gradient(900px 600px at 100% 30%,#3a0a14,transparent),var(--bg);background-attachment:fixed;line-height:1.7;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#07140f;z-index:60}
+#snow,#stars{position:fixed;inset:0;pointer-events:none;z-index:0}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3s infinite ease-in-out}
+@keyframes tw{50%{opacity:.1;transform:scale(.4)}}
+#lights{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:34px;display:flex;justify-content:space-around;z-index:50;pointer-events:none;border-top:2px solid #1d3a2b}
+#lights i{width:10px;height:15px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;margin-top:6px;animation:bulb 1.8s infinite alternate}
+@keyframes bulb{from{opacity:.35;filter:none}to{opacity:1;box-shadow:0 0 14px 4px currentColor}}
+nav{position:sticky;top:calc(34px + env(safe-area-inset-top,0px));z-index:40;display:flex;gap:4px;overflow-x:auto;padding:10px 16px;background:rgba(7,20,15,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav a{color:var(--ink);text-decoration:none;font-size:.85rem;padding:6px 12px;border-radius:99px;white-space:nowrap;transition:.3s}
+nav a:hover{background:var(--gold);color:#2a1a00}
+main,header,footer{position:relative;z-index:1}
+header{min-height:92vh;display:grid;place-items:center;text-align:center;padding:90px 20px 40px;background:linear-gradient(rgba(7,20,15,.2),var(--bg)),radial-gradient(circle at 50% 40%,#1c5a3d,transparent 60%)}
+.eyebrow{letter-spacing:.4em;text-transform:uppercase;font-size:.78rem;color:var(--gold)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(3rem,12vw,8rem);line-height:1;margin:12px 0;background:linear-gradient(90deg,#f6dc94,#fff,#e8c26a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:640px;margin:0 auto 24px;color:var(--mute);font-size:1.1rem}
+#tree{width:min(260px,70vw);margin:10px auto;filter:drop-shadow(0 0 30px rgba(232,194,106,.25))}
+.orn{cursor:pointer;transform-box:fill-box;transform-origin:center;transition:transform .25s}.orn:hover{transform:scale(1.4)}
+.tl{animation:bulb 1.4s infinite alternate}
+.btn{display:inline-block;background:var(--gold);color:#2a1a00;border:0;padding:11px 24px;border-radius:99px;font:600 .95rem var(--sans);cursor:pointer;text-decoration:none;transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(232,194,106,.35)}
+.btn.o{background:none;color:var(--gold);border:1px solid var(--gold)}
+section{max-width:1120px;margin:0 auto;padding:84px 20px 20px}
+h2{font-family:var(--serif);font-size:clamp(2rem,5vw,3.2rem);color:var(--gold);margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;backdrop-filter:blur(4px);transition:.4s;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.card h3{font-family:var(--serif);font-size:1.5rem;margin-bottom:6px}
+.card p,.card li{color:var(--mute);font-size:.95rem}.card ul{padding-left:18px}
+.big{font-size:2.4rem;display:block;margin-bottom:6px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.split p{color:var(--mute);margin-bottom:12px}
+.art{aspect-ratio:4/3;border-radius:22px;border:1px solid var(--line);display:grid;place-items:center;font-size:6rem;background:linear-gradient(135deg,#7d0f22,#0f4a30);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.sw{height:70px;border-radius:12px;margin-bottom:12px}
+.reveal{opacity:0;transform:translateY(34px);transition:1s cubic-bezier(.2,.7,.2,1)}.reveal.v{opacity:1;transform:none}
+.q{font-family:var(--serif);font-size:1.35rem;font-style:italic;color:var(--ink)}.q small{display:block;font:.8rem var(--sans);color:var(--gold);margin-top:8px;font-style:normal}
+.tline{position:relative;padding-left:28px;border-left:2px solid var(--gold)}
+.tline div{margin-bottom:22px;position:relative}.tline div::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--red);border:2px solid var(--gold)}
+.tline b{color:var(--gold);font-family:var(--serif);font-size:1.4rem}.tline p{color:var(--mute)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}details p{color:var(--mute);margin-top:10px}
+#player{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:22px}
+#pt{font-family:var(--serif);font-size:1.6rem;flex:1;min-width:180px}
+.bar{height:6px;background:rgba(255,255,255,.15);border-radius:6px;flex-basis:100%;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.eq{display:flex;gap:3px;align-items:flex-end;height:26px}.eq i{width:4px;height:6px;background:var(--gold)}.on .eq i{animation:eq .6s infinite alternate}.eq i:nth-child(2){animation-delay:.15s}.eq i:nth-child(3){animation-delay:.3s}.eq i:nth-child(4){animation-delay:.45s}
+@keyframes eq{to{height:26px}}
+.car{position:relative;overflow:hidden;border-radius:24px;border:1px solid var(--line);height:300px}
+.slides{display:flex;height:100%;transition:transform 1s cubic-bezier(.6,0,.2,1)}
+.slide{min-width:100%;display:grid;place-items:center;text-align:center;padding:30px;font-family:var(--serif);font-size:clamp(1.3rem,3vw,2.1rem)}
+.slide span{display:block;font-size:4rem}
+.dots{position:absolute;bottom:14px;left:0;right:0;text-align:center}.dots b{display:inline-block;width:9px;height:9px;margin:0 4px;border-radius:50%;background:#fff5;cursor:pointer}.dots b.a{background:var(--gold)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.g{aspect-ratio:1;border-radius:16px;overflow:hidden;cursor:zoom-in;border:1px solid var(--line)}
+.g div{width:100%;height:100%;display:grid;place-items:center;font-size:3.2rem;transition:transform .6s,filter .6s}
+.g:hover div{transform:scale(1.25) rotate(3deg);filter:brightness(1.2) saturate(1.3)}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:80;font-size:min(50vw,16rem);cursor:zoom-out}#lb.on{display:grid}
+#lb div{width:min(80vw,520px);aspect-ratio:1;border-radius:24px;display:grid;place-items:center;border:2px solid var(--gold)}
+.pop{position:fixed;pointer-events:none;z-index:70;font-size:1.3rem;animation:pop 1s forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) scale(.3);opacity:0}}
+footer{text-align:center;padding:70px 20px 50px;color:var(--mute);border-top:1px solid var(--line);margin-top:80px}
+footer b{font-family:var(--serif);font-size:2rem;color:var(--gold);display:block}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tabs .btn.on{background:var(--gold);color:#2a1a00}.tabs .btn{background:none;color:var(--gold);border:1px solid var(--gold)}
+.gm{display:none;text-align:center}.gm.on{display:block}.gi{margin:8px 0 14px;font-weight:600;color:var(--gold)}
+#mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:420px;margin:0 auto 14px}
+.cd{aspect-ratio:1;perspective:600px;cursor:pointer}.cd div{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}.cd.f div{transform:rotateY(180deg)}
+.cd span{position:absolute;inset:0;display:grid;place-items:center;font-size:2.1rem;border-radius:12px;border:1px solid var(--gold);backface-visibility:hidden}
+.cd .a{background:linear-gradient(135deg,#7d0f22,#2a0710)}.cd .b{background:#f6efe0;transform:rotateY(180deg)}.cd.ok .b{background:#c9f5d4;box-shadow:0 0 14px #4cff8a}
+#cv{width:100%;max-width:480px;border-radius:16px;border:1px solid var(--gold);background:linear-gradient(#0b2a4a,#173d6b);touch-action:none;cursor:none}
+#qq{font-family:var(--serif);font-size:1.6rem;margin:10px 0 16px;min-height:60px}
+#qa .btn{display:block;width:100%;max-width:420px;margin:8px auto;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+#qa .btn.ok{background:#1f8a4c}#qa .btn.no{background:#6a1a24}
+.pts{display:inline-block;margin-bottom:16px;padding:6px 16px;border:1px solid var(--gold);border-radius:99px;color:var(--gold)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="snow"></canvas><div id="stars"></div><div id="lights"></div>
+<nav id="nav"></nav>
+<header>
+ <div>
+  <div class="eyebrow">Dos mil años de luz</div>
+  <h1>Navidad</h1>
+  <p class="lead">Un viaje por la historia, las tradiciones y los sabores de la fiesta más universal del año. Toca el árbol: cada adorno tiene su propia magia.</p>
+  <svg id="tree" viewBox="0 0 300 360">
+   <polygon id="top" class="orn" points="150,6 158,28 182,28 163,42 170,64 150,50 130,64 137,42 118,28 142,28" fill="#e8c26a"/>
+   <polygon points="150,40 85,140 215,140" fill="#0f5a34"/><polygon points="150,90 65,205 235,205" fill="#0c4a2b"/><polygon points="150,150 45,285 255,285" fill="#093d23"/>
+   <rect x="132" y="285" width="36" height="50" fill="#5c3516" rx="4"/><g id="orns"></g>
+  </svg>
+  <div><a class="btn" href="#origen">Empezar el viaje</a> <a class="btn o" href="#villancicos">Escuchar villancicos</a></div>
+  <p style="margin-top:14px;color:var(--gold)">✨ Adornos tocados: <b id="cnt">0</b></p>
+ </div>
+</header>
+<main>
+<section id="origen"><div class="split reveal"><div><h2>El origen de la Navidad</h2>
+<p>Los evangelios no fijan una fecha para el nacimiento de Jesús. La primera mención de una celebración el 25 de diciembre en Roma aparece en el calendario conocido como Cronógrafo del año 354, que la sitúa hacia el 336.</p>
+<p>Esa fecha coincidía con el solsticio de invierno romano y con fiestas como las Saturnales (17–23 de diciembre) y el culto al Sol Invicto. Muchos historiadores creen que la Iglesia aprovechó un momento de celebración popular; otros defienden un cálculo teológico independiente. El debate sigue abierto.</p></div><div class="art">🌟</div></div></section>
+
+<section id="noel"><div class="split reveal"><div class="art" style="background:linear-gradient(135deg,#b3122b,#4a0711)">🎅</div><div><h2>La historia de Papá Noel</h2>
+<p>Su raíz está en san Nicolás de Mira, obispo del siglo IV en la actual Turquía, recordado por su generosidad con los necesitados. Los holandeses lo llevaron a Nueva York como <i>Sinterklaas</i>.</p>
+<p>El poema «A Visit from St. Nicholas» (1823) le dio trineo y renos; el dibujante Thomas Nast fijó su imagen en el siglo XIX; y los anuncios de Coca-Cola ilustrados por Haddon Sundblom desde 1931 la popularizaron en todo el mundo. No inventaron el traje rojo, pero sí lo hicieron universal.</p></div></div></section>
+
+<section id="arbol"><div class="split reveal"><div><h2>La historia del árbol</h2>
+<p>Los pueblos antiguos ya adornaban con ramas verdes en invierno como símbolo de vida. El árbol navideño tal y como lo conocemos nace en Alemania: hay registros de un árbol en Estrasburgo en 1605.</p>
+<p>Se extendió por Gran Bretaña con la reina Carlota (1800) y, sobre todo, con el grabado de la reina Victoria y el príncipe Alberto junto a su árbol, publicado en 1848. En 1882 Edward Johnson montó el primer árbol con luces eléctricas.</p></div><div class="art" style="background:linear-gradient(135deg,#0f4a30,#07140f)">🎄</div></div></section>
+
+<section id="mundo"><h2>Tradiciones por el mundo</h2><p class="sub">Una misma fiesta, mil maneras de vivirla.</p><div class="grid" id="trad"></div></section>
+<section id="colores"><h2>El significado de los colores</h2><p class="sub">Cada tono de la Navidad cuenta una historia.</p><div class="grid" id="col"></div></section>
+<section id="datos"><h2>Datos curiosos</h2><p class="sub">Lo que quizá no sabías.</p><div class="grid" id="dat"></div></section>
+<section id="frases"><h2>Frases navideñas</h2><div class="car reveal" id="car"><div class="slides" id="sl"></div><div class="dots" id="dots"></div></div></section>
+
+<section id="villancicos"><h2>Villancicos</h2><p class="sub">Melodías sintetizadas en tu navegador. Pulsa reproducir y deja que suene.</p>
+<div class="card" id="player"><div class="eq"><i></i><i></i><i></i><i></i></div><div id="pt">Jingle Bells</div>
+<button class="btn" id="bp">▶ Reproducir</button><button class="btn o" id="bn">⏭ Siguiente</button><div class="bar"><i id="pg"></i></div></div>
+<div class="grid" id="vil" style="margin-top:18px"></div></section>
+
+<section id="recetas"><h2>Recetas típicas</h2><div class="grid" id="rec"></div></section>
+<section id="cronologia"><h2>Cronología histórica</h2><div class="tline reveal" id="cro" style="margin-top:24px"></div></section>
+<section id="galeria"><h2>Galería</h2><p class="sub">Veinte escenas de la temporada. Pasa el cursor para ampliar; haz clic para verlas a pantalla completa.</p><div class="gal" id="gal"></div></section>
+<section id="juegos"><h2>Juegos navideños</h2><p class="sub">Tres pasatiempos para jugar en familia. Suma puntos en todos ellos.</p>
+<div class="pts">⭐ Puntos totales: <b id="tp">0</b></div>
+<div class="tabs"><button class="btn on" data-g="g1">🃏 Memorama</button><button class="btn" data-g="g2">🎁 Atrapa regalos</button><button class="btn" data-g="g3">❓ Quiz</button></div>
+<div class="card"><div id="g1" class="gm on"><div class="gi">Movimientos: <span id="mv">0</span> · Parejas: <span id="pr">0</span>/8</div><div id="mem"></div><button class="btn o" id="mr">🔄 Reiniciar</button></div>
+<div id="g2" class="gm"><div class="gi">Tiempo: <span id="ct">30</span> s · Puntos: <span id="cp">0</span> (🎁 ⭐ +5 · 🪨 −5)</div><canvas id="cv" width="480" height="340"></canvas><br><button class="btn" id="cb" style="margin-top:12px">▶ Iniciar</button><p style="color:var(--mute);font-size:.85rem;margin-top:8px">Mueve el ratón o el dedo, o usa ← →</p></div>
+<div id="g3" class="gm"><div class="gi">Pregunta <span id="qn">1</span>/6 · Aciertos: <span id="qs">0</span></div><div id="qq"></div><div id="qa"></div><button class="btn o" id="qr" style="display:none">🔄 Jugar de nuevo</button></div></div></section>
+<section id="faq"><h2>Preguntas frecuentes</h2><div id="faqs" style="margin-top:20px"></div></section>
+</main>
+<div id="lb"><div id="lbi"></div></div>
+<footer><b>Feliz Navidad</b>Que la paz, la salud y la luz acompañen tu hogar durante todo el año.<p style="margin-top:12px;font-size:.8rem">Los datos históricos son un resumen divulgativo.</p></footer>
+
+<script>
+const $=i=>document.getElementById(i),H=(id,h)=>$(id).innerHTML=h;
+const card=(i,t,p)=>`<div class="card reveal"><span class="big">${i}</span><h3>${t}</h3><p>${p}</p></div>`;
+/* nav */
+H("nav",[["origen","Origen"],["noel","Papá Noel"],["arbol","Árbol"],["mundo","Mundo"],["colores","Colores"],["datos","Curiosidades"],["frases","Frases"],["villancicos","Música"],["recetas","Recetas"],["cronologia","Cronología"],["galeria","Galería"],["juegos","Juegos"],["faq","FAQ"]].map(([a,b])=>`<a href="#${a}">${b}</a>`).join(""));
+/* luces y estrellas */
+const lc=["#ff3b4e","#ffd25a","#4dd2ff","#6dff9a","#ff8bd0"];
+H("lights",Array.from({length:Math.ceil(innerWidth/38)},(_,i)=>`<i style="background:${lc[i%5]};color:${lc[i%5]};animation-delay:${(i%7)*.25}s"></i>`).join(""));
+H("stars",Array.from({length:70},()=>`<div class="star" style="left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s"></div>`).join(""));
+/* nieve */
+const cv=$("snow"),cx=cv.getContext("2d");let fl=[];
+function rs(){cv.width=innerWidth;cv.height=innerHeight}addEventListener("resize",rs);rs();
+for(let i=0;i<140;i++)fl.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2.8+.8,v:Math.random()+.4,o:Math.random()*6});
+(function f(){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle="rgba(255,255,255,.8)";fl.forEach(s=>{s.y+=s.v;s.o+=.012;s.x+=Math.sin(s.o)*.5;if(s.y>cv.height){s.y=-6;s.x=Math.random()*cv.width}cx.beginPath();cx.arc(s.x,s.y,s.r,0,7);cx.fill()});requestAnimationFrame(f)})();
+/* audio */
+let ac=null,snd=true;
+const au=()=>{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();return ac};
+function tn(f,d=.2,t="triangle",v=.12,s=0){try{const c=au(),o=c.createOscillator(),g=c.createGain(),T=c.currentTime+s;o.type=t;o.frequency.value=f;g.gain.setValueAtTime(v,T);g.gain.exponentialRampToValueAtTime(.001,T+d);o.connect(g);g.connect(c.destination);o.start(T);o.stop(T+d)}catch(e){}}
+const bell=()=>{tn(1318,.6,"sine",.14);tn(1760,.7,"sine",.07,.05)};
+/* árbol */
+const oc=["#e63946","#e8c26a","#3a86ff","#ff6fb5","#ffffff","#9b5de5"];let n=0;
+[[150,70],[125,120],[178,122],[100,175],[150,170],[200,178],[78,240],[125,232],[178,236],[225,242]].forEach(([x,y],i)=>{
+ const c=document.createElementNS("http://www.w3.org/2000/svg","circle");c.setAttribute("cx",x);c.setAttribute("cy",y);c.setAttribute("r",9);c.setAttribute("class","orn");c.setAttribute("fill",oc[i%6]);c.dataset.i=i%6;
+ c.onclick=e=>{c.dataset.i=(+c.dataset.i+1)%6;c.setAttribute("fill",oc[c.dataset.i]);bell();burst(e.clientX,e.clientY);$("cnt").textContent=++n};$("orns").appendChild(c);
+ const l=document.createElementNS("http://www.w3.org/2000/svg","circle");l.setAttribute("cx",x+15);l.setAttribute("cy",y+9);l.setAttribute("r",3);l.setAttribute("fill","#ffe9a0");l.setAttribute("class","tl");l.style.animationDelay=i*.13+"s";$("orns").appendChild(l)});
+$("top").onclick=e=>{[523,659,784,1046].forEach((f,i)=>tn(f,.3,"triangle",.14,i*.1));burst(e.clientX,e.clientY,14)};
+function burst(x,y,k=8){for(let i=0;i<k;i++){const p=document.createElement("div");p.className="pop";p.textContent=["✨","❄️","⭐","🎁"][i%4];p.style.cssText+=`left:${x}px;top:${y}px;--x:${(Math.random()-.5)*160}px;--y:${(Math.random()-.9)*140}px`;document.body.appendChild(p);setTimeout(()=>p.remove(),1000)}}
+/* contenido */
+H("trad",[["🇲🇽","México","Las posadas (16–24 dic) recrean la búsqueda de alojamiento de María y José, con piñatas, ponche y cánticos."],["🇪🇸","España","Nochebuena en familia, la Lotería de Navidad el 22 de diciembre y los Reyes Magos el 6 de enero."],["🇩🇪","Alemania","Calendario de Adviento, coronas de cuatro velas y mercadillos navideños con vino caliente especiado."],["🇮🇹","Italia","El belén es protagonista y el 6 de enero llega la Befana, una bruja bondadosa que reparte dulces."],["🇸🇪","Suecia","El 13 de diciembre se celebra Santa Lucía: niñas con coronas de velas y bollos de azafrán."],["🇵🇭","Filipinas","Las Simbang Gabi son nueve misas de madrugada, y los faroles gigantes (parols) iluminan todo el país."],["🇯🇵","Japón","Se vive como fiesta romántica y de luces; comer pollo frito y pastel de nata es costumbre popular."],["🇻🇪","Venezuela","En Caracas la gente va a misa de madrugada en patines, y las calles se cierran al tráfico."],["🇦🇺","Australia","Llega en pleno verano: barbacoas, playa y villancicos al aire libre."]].map(a=>card(...a)).join(""));
+H("col",[["#b3122b","Rojo","Evoca la sangre del martirio de san Nicolás y la vitalidad; hoy simboliza el amor y la generosidad."],["#0f5a34","Verde","Las plantas perennes simbolizan la vida que resiste el invierno y la esperanza."],["#e8c26a","Dorado","Recuerda la estrella de Belén y los regalos de los Reyes Magos: luz y abundancia."],["#f6efe0","Blanco","Representa la pureza, la paz y, naturalmente, la nieve."]].map(([c,t,p])=>`<div class="card reveal"><div class="sw" style="background:${c}"></div><h3>${t}</h3><p>${p}</p></div>`).join(""));
+H("dat",[["💌","La primera tarjeta","Henry Cole encargó la primera tarjeta navideña comercial en Londres en 1843."],["📖","Un cuento que cambió todo","«Cuento de Navidad» de Dickens (1843) reavivó el espíritu de generosidad de la fiesta."],["🚫","Navidad prohibida","En 1647 el Parlamento puritano inglés prohibió celebrarla; la medida duró hasta 1660."],["🔔","Jingle Bells","James Lord Pierpont la publicó en 1857 como «One Horse Open Sleigh»; no era una canción navideña."],["🌺","La flor de Nochebuena","La poinsettia es originaria de México, donde se llama flor de Nochebuena."],["🛰️","Santa en el radar","Desde 1955 el NORAD sigue cada año el vuelo de Papá Noel."]].map(a=>card(...a)).join(""));
+const fr=[["Honraré la Navidad en mi corazón y trataré de conservarla todo el año.","Charles Dickens, Cuento de Navidad"],["Sí, Virginia, Santa Claus existe.","The New York Sun, 1897"],["La Navidad no es un día ni una estación, es un estado de ánimo.","Calvin Coolidge"],["Que tu corazón sea ligero y tus días, luminosos.","Deseo tradicional"],["La Navidad es un tiempo de esperanza compartida.","Dicho popular"]];
+H("sl",fr.map(([q,a],i)=>`<div class="slide" style="background:linear-gradient(135deg,${["#7d0f22,#2a0710","#0f4a30,#07140f","#4a3a0a,#1a1405","#12305a,#07101f","#5a1240,#1a0712"][i]})"><div><span>${["🕯️","🎅","❄️","⭐","🎁"][i]}</span>«${q}»<div class="q"><small>${a}</small></div></div></div>`).join(""));
+H("dots",fr.map((_,i)=>`<b data-i="${i}"></b>`).join(""));
+let ci=0;const go=i=>{ci=i%fr.length;$("sl").style.transform=`translateX(-${ci*100}%)`;document.querySelectorAll("#dots b").forEach((d,k)=>d.classList.toggle("a",k==ci))};go(0);
+$("dots").onclick=e=>e.target.dataset.i&&go(+e.target.dataset.i);setInterval(()=>go(ci+1),4500);
+H("vil",[["Noche de paz","Letra de Joseph Mohr y música de Franz Gruber, estrenada en Oberndorf (Austria) en 1818."],["Campana sobre campana","Villancico tradicional español, popular en toda Hispanoamérica."],["Adeste Fideles","Himno latino del siglo XVIII, conocido en español como «Venid, fieles todos»."],["Jingle Bells","Compuesta en 1857 por James Lord Pierpont."],["We Wish You a Merry Christmas","Canción tradicional inglesa del oeste de Inglaterra, vinculada a los cantores que visitaban las casas."]].map(([t,p])=>card("🎶",t,p)).join(""));
+H("rec",[["🦃","Pavo relleno","Unta el pavo con mantequilla, ajo y hierbas, rellénalo con pan, manzana y frutos secos, y hornéalo a 180 °C unos 20 minutos por cada 500 g, regándolo a menudo."],["🍯","Turrón de almendra","Tuesta almendras, cuece miel y azúcar hasta punto de caramelo, mezcla con clara montada, vierte en un molde con oblea y deja reposar."],["🍞","Panettone","Masa enriquecida con mantequilla, huevo, naranja confitada y pasas, con fermentación lenta de varias horas y horneado en molde alto."],["🍷","Ponche navideño","Hierve tejocotes, manzana, guayaba, caña y canela con piloncillo a fuego suave 40 minutos; sirve caliente."]].map(a=>card(...a)).join(""));
+H("cro",[["Siglo IV","San Nicolás, obispo de Mira, origen de la leyenda de Papá Noel."],["Hacia 336","Primer registro de la Navidad el 25 de diciembre en Roma."],["1223","San Francisco de Asís monta el primer belén viviente en Greccio."],["1605","Primer registro de un árbol de Navidad en Estrasburgo."],["1647","Inglaterra prohíbe la celebración de la Navidad."],["1818","Se estrena «Noche de paz» en Austria."],["1823","Se publica «A Visit from St. Nicholas»."],["1843","Primera tarjeta navideña y publicación de «Cuento de Navidad»."],["1882","Primer árbol con luces eléctricas."],["1931","Coca-Cola populariza la imagen moderna de Santa Claus."]].map(([a,b])=>`<div><b>${a}</b><p>${b}</p></div>`).join(""));
+const gl=[["🎄","#0f5a34,#07140f"],["🎁","#b3122b,#4a0711"],["✨","#3a2a6a,#0d0820"],["🔔","#8a6a10,#2a1f04"],["🍪","#7a4a1a,#2a1a0a"],["⛄","#2a5a8a,#0a1a2e"],["🦌","#5a3a1a,#1a0f06"],["🕯️","#8a4a10,#2a1204"],["🌟","#8a7a10,#2a2504"],["🧦","#b3122b,#0f4a30"],["🎅","#b3122b,#3a0610"],["🍷","#6a1030,#1a0410"],["🛷","#1a4a6a,#06141e"],["❄️","#2a4a8a,#0a1230"],["🏠","#7a3a1a,#2a1008"],["🎶","#4a2a7a,#140a28"],["🍬","#b3305a,#3a0a20"],["🥂","#8a6a2a,#2a1f0a"],["🌲","#0a4a2a,#031a0f"],["💫","#3a3a8a,#0a0a2a"]];
+H("gal",gl.map(([e,c],i)=>`<div class="g reveal" data-i="${i}"><div style="background:linear-gradient(135deg,${c})">${e}</div></div>`).join(""));
+$("gal").onclick=e=>{const g=e.target.closest(".g");if(!g)return;const [em,c]=gl[g.dataset.i];$("lbi").style.background=`linear-gradient(135deg,${c})`;$("lbi").textContent=em;$("lb").classList.add("on")};
+$("lb").onclick=()=>$("lb").classList.remove("on");
+H("faqs",[["¿Por qué se celebra el 25 de diciembre?","No se conoce la fecha real del nacimiento de Jesús. El 25 de diciembre aparece en Roma hacia el siglo IV y coincide con festividades del solsticio de invierno."],["¿Todos los países celebran la Navidad el mismo día?","No. Muchas iglesias ortodoxas la celebran el 7 de enero por usar el calendario juliano, y en España y Latinoamérica el 6 de enero se celebra la Epifanía."],["¿Papá Noel y san Nicolás son la misma persona?","Papá Noel es una figura cultural inspirada en san Nicolás de Mira, a la que se fueron sumando rasgos de distintas tradiciones."],["¿Por qué se pone un árbol?","Deriva de antiguas costumbres europeas de usar ramas perennes como símbolo de vida, consolidadas en Alemania."],["¿Qué significa «villancico»?","Procede de «villano», habitante de una villa: eran canciones populares que más tarde se asociaron a la Navidad."]].map(([q,a])=>`<details class="reveal"><summary>${q}</summary><p>${a}</p></details>`).join(""));
+/* música */
+const S={C:0,"C#":1,D:2,E:4,F:5,"F#":6,G:7,A:9,B:11},fq=x=>{const m=x.match(/^([A-G]#?)(\d)$/);return 440*2**(((+m[2]-4)*12+S[m[1]]-9)/12)};
+const so=[{n:"Jingle Bells",t:.28,m:[["E4",1],["E4",1],["E4",2],["E4",1],["E4",1],["E4",2],["E4",1],["G4",1],["C4",1.5],["D4",.5],["E4",4],["F4",1],["F4",1],["F4",1.5],["F4",.5],["F4",1],["E4",1],["E4",1],["E4",.5],["E4",.5],["E4",1],["D4",1],["D4",1],["E4",1],["D4",2],["G4",2]]},
+{n:"Noche de paz",t:.38,m:[["G4",1.5],["A4",.5],["G4",1],["E4",3],["G4",1.5],["A4",.5],["G4",1],["E4",3],["D5",2],["D5",1],["B4",3],["C5",2],["C5",1],["G4",3]]},
+{n:"We Wish You a Merry Christmas",t:.3,m:[["D4",1],["G4",1],["G4",.5],["A4",.5],["G4",.5],["F#4",.5],["E4",1],["E4",1],["E4",1],["A4",1],["A4",.5],["B4",.5],["A4",.5],["G4",.5],["F#4",1],["D4",1],["D4",1],["B4",1],["B4",.5],["C5",.5],["B4",.5],["A4",.5],["G4",1],["E4",1],["D4",.5],["D4",.5],["E4",1],["A4",1],["F#4",1],["G4",2]]}];
+let si=0,ni=0,tm=null,pl=false;
+function nx(){if(!pl)return;const s=so[si];if(ni>=s.m.length)ni=0;const[k,b]=s.m[ni];tn(fq(k),b*s.t*.95,"triangle",.13);tn(fq(k)/2,b*s.t*.95,"sine",.05);$("pg").style.width=ni/s.m.length*100+"%";ni++;tm=setTimeout(nx,b*s.t*1000)}
+function stop(){pl=false;clearTimeout(tm);$("player").classList.remove("on");$("bp").textContent="▶ Reproducir"}
+$("bp").onclick=()=>{if(pl)return stop();au();pl=true;$("player").classList.add("on");$("bp").textContent="⏸ Pausar";nx()};
+$("bn").onclick=()=>{const w=pl;stop();si=(si+1)%so.length;ni=0;$("pt").textContent=so[si].n;bell();if(w)setTimeout(()=>$("bp").click(),300)};
+/* juegos */
+let tp=0;const pts=k=>{tp=Math.max(0,tp+k);$("tp").textContent=tp};let cg=false;
+document.querySelectorAll(".tabs .btn").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs .btn,.gm").forEach(x=>x.classList.remove("on"));b.classList.add("on");$(b.dataset.g).classList.add("on");cg=false;tn(880,.1)});
+/* memorama */
+const em=["🎅","🎄","🎁","⛄","🔔","⭐","🦌","🍪"];let op=[],lk=false,pr=0,mv=0;
+function mem(){const d=[...em,...em].sort(()=>Math.random()-.5);pr=mv=0;op=[];lk=false;$("mv").textContent=0;$("pr").textContent=0;
+ H("mem",d.map(e=>`<div class="cd" data-e="${e}"><div><span class="a">🎄</span><span class="b">${e}</span></div></div>`).join(""));
+ document.querySelectorAll(".cd").forEach(c=>c.onclick=()=>{if(lk||c.classList.contains("f"))return;c.classList.add("f");tn(600,.08,"square",.05);op.push(c);
+  if(op.length==2){mv++;$("mv").textContent=mv;lk=true;const[a,b]=op;
+   if(a.dataset.e==b.dataset.e){a.classList.add("ok");b.classList.add("ok");$("pr").textContent=++pr;tn(784,.12);tn(1046,.2,"triangle",.14,.1);pts(10);op=[];lk=false;if(pr==8){[523,659,784,1046].forEach((f,i)=>tn(f,.25,"triangle",.14,i*.12));pts(Math.max(5,40-mv*2));burst(innerWidth/2,innerHeight/2,16)}}
+   else setTimeout(()=>{a.classList.remove("f");b.classList.remove("f");op=[];lk=false},800)}})}
+$("mr").onclick=mem;mem();
+/* atrapa regalos */
+const cv2=$("cv"),g=cv2.getContext("2d");let it=[],bx=240,cp=0,ct=30,lt=0,sp=0,rl=null;
+const mvx=x=>{const r=cv2.getBoundingClientRect();bx=Math.min(440,Math.max(40,(x-r.left)*480/r.width))};
+cv2.addEventListener("mousemove",e=>mvx(e.clientX));cv2.addEventListener("touchmove",e=>{mvx(e.touches[0].clientX);e.preventDefault()},{passive:false});
+addEventListener("keydown",e=>{if(!cg)return;if(e.key=="ArrowLeft"){bx=Math.max(40,bx-30);e.preventDefault()}if(e.key=="ArrowRight"){bx=Math.min(440,bx+30);e.preventDefault()}});
+$("cb").onclick=()=>{if(cg)return;it=[];cp=0;ct=30;cg=true;lt=performance.now();sp=0;$("cp").textContent=0;$("ct").textContent=30;clearInterval(rl);
+ rl=setInterval(()=>{if(!cg)return clearInterval(rl);$("ct").textContent=--ct;if(ct<=0)fin()},1000);requestAnimationFrame(lp)};
+function fin(){cg=false;clearInterval(rl);const w=Math.max(0,cp);pts(w);[523,659,784,1046].forEach((f,i)=>tn(f,.25,"triangle",.14,i*.12));g.fillStyle="rgba(0,0,0,.6)";g.fillRect(0,0,480,340);g.fillStyle="#e8c26a";g.font="bold 30px sans-serif";g.textAlign="center";g.fillText("¡Fin! +"+w+" puntos",240,170)}
+function lp(t){if(!cg)return;const dt=(t-lt)/16.7;lt=t;sp-=dt;
+ if(sp<=0){sp=28;const b=Math.random()>.25;it.push({x:20+Math.random()*440,y:-20,v:1.8+Math.random()*2.2,e:b?(Math.random()>.5?"🎁":"⭐"):"🪨",b})}
+ g.clearRect(0,0,480,340);g.font="30px serif";g.textAlign="center";
+ it=it.filter(o=>{o.y+=o.v*dt;g.fillText(o.e,o.x,o.y);if(o.y>290&&o.y<320&&Math.abs(o.x-bx)<45){cp+=o.b?5:-5;o.b?tn(784,.12):tn(180,.3,"sawtooth",.1);$("cp").textContent=cp;return false}return o.y<360});
+ g.font="46px serif";g.fillText("🧺",bx,325);requestAnimationFrame(lp)}
+/* quiz */
+const Q=[["¿Qué obispo del siglo IV inspiró a Papá Noel?",["San Nicolás de Mira","San Francisco","San Pedro","San Jorge"],0],["¿En qué país nace el árbol de Navidad moderno?",["España","México","Alemania","Brasil"],2],["¿Qué regalos llevan los Reyes Magos?",["Oro, incienso y mirra","Pan y vino","Seda y plata","Frutas"],0],["¿Qué flor navideña es originaria de México?",["Tulipán","Nochebuena","Girasol","Rosa"],1],["¿Qué año se estrenó «Noche de paz»?",["1618","1818","1918","1718"],1],["¿Quién reparte dulces en Italia el 6 de enero?",["La Befana","Santa Lucía","Sinterklaas","El Niño Jesús"],0]];
+let qi=0,qc=0;
+function qp(){const[q,o,k]=Q[qi];$("qn").textContent=qi+1;$("qq").textContent=q;$("qr").style.display="none";H("qa",o.map((x,i)=>`<button class="btn" data-i="${i}">${x}</button>`).join(""));
+ document.querySelectorAll("#qa .btn").forEach(b=>b.onclick=()=>{const bs=document.querySelectorAll("#qa .btn");bs.forEach(x=>x.onclick=null);
+  if(+b.dataset.i==k){b.classList.add("ok");qc++;pts(10);tn(784,.12);tn(1046,.2,"triangle",.14,.1)}else{b.classList.add("no");bs[k].classList.add("ok");tn(180,.3,"sawtooth",.1)}
+  $("qs").textContent=qc;setTimeout(()=>{if(++qi<Q.length)qp();else{$("qq").textContent=`¡Terminaste! Aciertos: ${qc}/${Q.length} 🎉`;H("qa","");$("qr").style.display="inline-block";bell()}},1200)})}
+$("qr").onclick=()=>{qi=0;qc=0;$("qs").textContent=0;qp()};qp();
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(e=>io.observe(e));
+</script>
+</body>
+</html>
